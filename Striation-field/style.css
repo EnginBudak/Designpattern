@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a1a;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#ui {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  color: #111;
+  font-size: 12px;
+  line-height: 1;
+}
+
+#speed-slider, #diff-slider {
+  width: 160px;
+  accent-color: #111;
+}
+
+#separator {
+  color: #ccc;
+}
+
+#speed-value {
+  width: 48px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#hint {
+  color: #777;
+  font-size: 11px;
+}
+
+#next-btn, #reset-btn {
+  position: fixed;
+  bottom: 24px;
+  z-index: 20;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  color: #111;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.2s ease;
+}
+
+#next-btn {
+  right: 12px;
+}
+
+#reset-btn {
+  right: 110px;
+}
+
+#next-btn:hover, #reset-btn:hover {
+  background: rgba(255, 255, 255, 0.90);
+}
+
+.hidden {
+  display: none !important;
+}
+
+#guess-input {
+  position: fixed;
+  bottom: 96px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 25;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  color: #111;
+  border: none;
+  cursor: text;
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+  outline: none;
+}
+
+#guess-input::placeholder {
+  color: #999;
+}
+
+#guess-input:focus {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+#clock-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  pointer-events: none;
+}
+
+#play-btn {
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  color: #111;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.2s ease;
+  pointer-events: auto;
+  margin-top: 550px;
+}
+
+#clock {
+  display: none;
+}
+
+#play-btn {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  color: #111;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.2s ease;
+}
+
+#play-btn:hover {
+  background: rgba(255, 255, 255, 0.95);
+}
